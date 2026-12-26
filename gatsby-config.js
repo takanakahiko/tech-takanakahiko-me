@@ -5,7 +5,7 @@ module.exports = {
       name: `takanakahiko`,
       summary: `who lives and works in Tokyo building useful things.`,
     },
-    description: `A starter blog demonstrating what Gatsby can do.`,
+    description: `takanakahiko の技術ブログです。GitHub Actions、Google Cloud、Go、Node.js などを使った開発でつまずいたことと、その解決方法を記録しています。`,
     siteUrl: `https://tech.takanakahiko.me/`,
     social: {
       twitter: `takanakahiko`,
@@ -48,14 +48,9 @@ module.exports = {
         ],
       },
     },
+    `gatsby-plugin-image`,
     `gatsby-transformer-sharp`,
     `gatsby-plugin-sharp`,
-    {
-      resolve: `gatsby-plugin-google-analytics`,
-      options: {
-        trackingId: `UA-87763752-6`,
-      },
-    },
     {
       resolve: `gatsby-plugin-feed`,
       options: {
@@ -104,7 +99,7 @@ module.exports = {
               }
             `,
             output: "/rss.xml",
-            title: "Gatsby Starter Blog RSS Feed",
+            title: "takanakahiko tech Blog",
           },
         ],
       },
