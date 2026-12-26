@@ -7,6 +7,8 @@
   "build": {
     "command": "yarn build"
   },
+  // PR のプレビュー（`wrangler preview`）に必要。設定は空でよい
+  "previews": {},
   "assets": {
     "directory": "./public",
     "not_found_handling": "404-page"
