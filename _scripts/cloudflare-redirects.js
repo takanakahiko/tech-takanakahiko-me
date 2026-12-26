@@ -1,8 +1,12 @@
 // Netlify は大文字を含む URL を小文字の URL へ転送していたので、小文字の URL がリンクや検索結果に残っている。
 // Cloudflare は大文字と小文字を区別するため、小文字の URL を本来の URL へ転送する。
-// Netlify で使うと転送がループするので、Cloudflare 用のビルドでだけ実行する。
+// Netlify で使うと転送がループするので、Netlify では何もしない。
 const fs = require("fs")
 const path = require("path")
+
+if (process.env.NETLIFY) {
+  process.exit(0)
+}
 
 const publicDir = path.join(__dirname, "..", "public")
 const lines = fs

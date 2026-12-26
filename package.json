@@ -51,8 +51,8 @@
     "url": "git+https://https://github.com/takanakahiko/tech-takanakahiko-me.git"
   },
   "scripts": {
-    "build": "gatsby build",
-    "build:cloudflare": "gatsby build && node ./_scripts/cloudflare-redirects.js",
+    "build": "gatsby build && node ./_scripts/cloudflare-redirects.js",
+    "build:cloudflare": "yarn build",
     "develop": "gatsby develop",
     "format": "prettier --write \"**/*.{js,jsx,ts,tsx,json,md}\"",
     "start": "npm run develop",
