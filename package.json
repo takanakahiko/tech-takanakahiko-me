@@ -3,6 +3,7 @@
   "private": true,
   "description": "https://tech.takanakahiko.me/",
   "version": "0.1.0",
+  "packageManager": "yarn@1.22.22",
   "author": "takanakahiko <takanakahiko@gmail.com>",
   "bugs": {
     "url": "https://github.com/takanakahiko/tech-takanakahiko-me/issues"
@@ -51,6 +52,7 @@
   },
   "scripts": {
     "build": "gatsby build",
+    "build:cloudflare": "gatsby build && node ./_scripts/cloudflare-redirects.js",
     "develop": "gatsby develop",
     "format": "prettier --write \"**/*.{js,jsx,ts,tsx,json,md}\"",
     "start": "npm run develop",

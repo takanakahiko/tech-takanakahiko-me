@@ -10,3 +10,9 @@
 ## build / develop
 
 See package.json
+
+## deploy (Cloudflare Workers)
+
+- 設定は `wrangler.jsonc`
+- ビルドコマンド: `yarn build:cloudflare`
+- デプロイコマンド: `npx wrangler deploy`

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  // Cloudflare Workers の静的配信の設定。ビルドコマンドは `yarn build:cloudflare`。
+  // 独自ドメイン (routes) はここに書かない。書くと、次のデプロイで DNS が確認なしに切り替わる。
+  "name": "tech-takanakahiko-me",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}
