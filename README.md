@@ -14,5 +14,5 @@ See package.json
 ## deploy (Cloudflare Workers)
 
 - 設定は `wrangler.jsonc`
-- ビルドコマンド: `yarn build:cloudflare`
+- ビルドコマンド: 不要（`wrangler deploy` が `wrangler.jsonc` の `build.command` を実行する）
 - デプロイコマンド: `npx wrangler deploy`
