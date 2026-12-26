@@ -73,6 +73,12 @@
     "**/gatsby/path-to-regexp": "0.1.13",
     "**/gatsby/webpack": "~5.104.1",
     "**/gatsby/webpack-dev-middleware": "^7.4.6",
-    "@graphql-tools/utils": "^12.0.1"
+    "@graphql-tools/utils": "^12.0.1",
+    "**/engine.io/ws": "^8.23.0",
+    "**/engine.io-client/ws": "^8.23.0",
+    "**/socket.io-adapter/ws": "^8.23.0",
+    "css-what": "^8.1.0",
+    "**/cheerio/parse5": "^8.1.1",
+    "**/parse5-htmlparser2-tree-adapter/parse5": "^8.1.1"
   }
 }
